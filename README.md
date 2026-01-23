@@ -1,4 +1,4 @@
-# Contrib Drupal module template
+# Contrib Drupal modules development
 
 ## How to work
 
