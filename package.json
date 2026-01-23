@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "spellcheck": "cspell -c web/core/.cspell.json --cache"
+  },
+  "dependencies": {
+    "cspell": "^9.3.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "eslint-plugin-drupal-contrib": "^2.1.0",
+    "prettier": "^3.7.4"
+  }
+}

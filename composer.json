@@ -1,0 +1,121 @@
+{
+    "name": "my/contrib-modules",
+    "description": "Project template for Drupal contrib modules",
+    "type": "project",
+    "license": "GPL-2.0-or-later",
+    "repositories": {
+        "0": {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        },
+        "1": {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    },
+    "require": {
+        "composer/installers": "^2.3",
+        "cweagans/composer-patches": "^1.7",
+        "drupal/admin_toolbar": "^3.6",
+        "drupal/ai": "^1.2",
+        "drupal/clean_code": "^1.0@alpha",
+        "drupal/coder": "^8.3",
+        "drupal/config_devel": "^1.11",
+        "drupal/core-composer-scaffold": "^11.2",
+        "drupal/core-recommended": "^11.2",
+        "drupal/devel": "^5.4",
+        "drupal/editoria11y": "^2.2",
+        "drupal/masquerade": "^2.0",
+        "drupal/simplei": "^3.0",
+        "drupal/token": "^1.16",
+        "drupal/tool": "^1.0@alpha",
+        "drupal/webform": "^6.3@beta",
+        "drupal/webprofiler": "^11.1",
+        "drush/drush": "^13.6",
+        "mglaman/composer-drupal-lenient": "^1.0",
+        "phpcompatibility/php-compatibility": "dev-develop",
+        "roave/security-advisories": "dev-latest"
+    },
+    "require-dev": {
+        "drupal/core-dev": "^11.0",
+        "jacerider/grumphp-drupal": "^1.0",
+        "mikey179/vfsstream": "^1.6",
+        "phpro/grumphp": "^2.18",
+        "weitzman/drupal-test-traits": "^2.6"
+    },
+    "conflict": {
+        "drupal/drupal": "*"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "cweagans/composer-patches": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "drupal/core-composer-scaffold": true,
+            "jacerider/grumphp-drupal": true,
+            "mglaman/composer-drupal-lenient": true,
+            "php-http/discovery": true,
+            "phpro/grumphp": true,
+            "phpro/grumphp-shim": true,
+            "phpstan/extension-installer": true,
+            "tbachert/spi": true
+        },
+        "sort-packages": true,
+        "vendor-dir": "vendor",
+        "preferred-install": "dist"
+    },
+    "extra": {
+        "patches": {
+        },
+        "drupal-lenient": {
+            "allowed-list": [
+
+            ]
+        },
+        "enable-patching": true,
+        "drupal-scaffold": {
+            "locations": {
+                "web-root": "./web"
+            },
+            "file-mapping": {
+                "./.gitignore": false,
+                "[web-root]/sites/default/settings.php": false,
+                "[web-root]/sites/development.services.yml": false
+            }
+        },
+        "installer-paths": {
+            "web/core": [
+                "type:drupal-core"
+            ],
+            "web/libraries/{$name}": [
+                "type:drupal-library"
+            ],
+            "web/modules/contrib/{$name}": [
+                "type:drupal-module"
+            ],
+            "web/profiles/contrib/{$name}": [
+                "type:drupal-profile"
+            ],
+            "web/themes/contrib/{$name}": [
+                "type:drupal-theme"
+            ],
+            "drush/Commands/contrib/{$name}": [
+                "type:drupal-drush"
+            ],
+            "web/modules/custom/{$name}": [
+                "type:drupal-custom-module"
+            ],
+            "web/profiles/custom/{$name}": [
+                "type:drupal-custom-profile"
+            ],
+            "web/themes/custom/{$name}": [
+                "type:drupal-custom-theme"
+            ]
+        }
+    },
+    "scripts": {
+
+    }
+}

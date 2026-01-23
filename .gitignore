@@ -1,0 +1,28 @@
+# We need only the scaffold files
+/vendor/
+/web/
+/recipes/
+/config/
+
+.editorconfig
+.gitattributes
+
+# Build results
+/node_modules/
+composer.lock
+package-lock.json
+
+# AI tools
+.claude
+.claude-*
+.taskmaster
+.mcp.json
+CLAUDE.md
+
+# IDE
+.idea/
+
+# Testing files
+.cspellcache
+*.sql.*
+junit.xml
