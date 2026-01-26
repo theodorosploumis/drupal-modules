@@ -102,7 +102,6 @@ ddev phpunit
 ```bash
 npm install cspell
 npm run spellcheck web/modules/custom/
-
 ```
 
 ## See also
