@@ -27,6 +27,8 @@
         "drupal/editoria11y": "^2.2",
         "drupal/inline_entity_form": "^3.0",
         "drupal/masquerade": "^2.0",
+        "drupal/search_api_autocomplete": "^1.11",
+        "drupal/search_api_solr": "^4.3",
         "drupal/simplei": "^3.0",
         "drupal/token": "^1.16",
         "drupal/tool": "^1.0@alpha",
