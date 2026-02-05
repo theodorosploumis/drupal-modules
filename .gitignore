@@ -19,6 +19,9 @@ package-lock.json
 .mcp.json
 CLAUDE.md
 
+# Do not track any .claude/ in module subdirectories
+**/.claude/
+
 # IDE
 .idea/
 
