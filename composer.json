@@ -35,6 +35,7 @@
         "drupal/webform": "^6.3@beta",
         "drupal/webprofiler": "^11.1",
         "drush/drush": "^13.6",
+        "mailerlite/mailerlite-php": "^1.0",
         "mglaman/composer-drupal-lenient": "^1.0",
         "phpcompatibility/php-compatibility": "dev-develop",
         "roave/security-advisories": "dev-latest"
