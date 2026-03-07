@@ -24,6 +24,7 @@ CLAUDE.md
 
 # IDE
 .idea/
+phpstorm_plugins
 
 # Testing files
 .cspellcache
