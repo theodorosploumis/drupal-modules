@@ -1,0 +1,34 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.0",
+  "base_commit_sha": "1fc3673aa3f89cf5513c65642f2351cc50e2b0a3",
+  "prompts": {
+    "67a7fb17d989e881": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "opencode-transcript-ses_2b071b376ffeMalUPULSdwEyvW-6d43ed6c-86cc-47fb-8682-6c09e0e4afad",
+        "model": "unknown"
+      },
+      "human_author": "Theodoros Ploumis",
+      "messages": [],
+      "total_additions": 36,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "8181da8e96ca39b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "opencode-transcript-ses_2b071b376ffeMalUPULSdwEyvW-1ce04bdc-5a95-43d2-946a-941a85efe66d",
+        "model": "unknown"
+      },
+      "human_author": "Theodoros Ploumis",
+      "messages": [],
+      "total_additions": 78,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    }
+  }
+}
