@@ -1,0 +1,19 @@
+.agents/skills/active-issues/SKILL.md
+  s_1dcf4d5ddea0ee::t_6bc76ba662ce48 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8e4ff647bea0ffa57eb2f488f18b5e82fff3cf1f",
+  "prompts": {},
+  "sessions": {
+    "s_1dcf4d5ddea0ee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f630e748-de5f-4137-b7c7-1d12a829e7f4",
+        "model": "unknown"
+      },
+      "human_author": "Theodoros Ploumis <me@theodorosploumis.com>"
+    }
+  }
+}
