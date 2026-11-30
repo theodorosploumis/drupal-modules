@@ -1,0 +1,14 @@
+.gitignore
+  h_18931ba0e9066f 19-20,24,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "056d3367dcb46aaea2b0c99c52c8edd38c7bf0bb",
+  "prompts": {},
+  "humans": {
+    "h_18931ba0e9066f": {
+      "author": "Theodoros Ploumis <me@theodorosploumis.com>"
+    }
+  }
+}
