@@ -33,3 +33,4 @@ phpstorm_plugins
 .cspellcache
 *.sql.*
 junit.xml
+/web/modules/custom/**/.commandcode/
