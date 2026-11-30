@@ -16,11 +16,14 @@ package-lock.json
 .claude
 .claude-*
 .taskmaster
+.dmux
+.commandcode
 .mcp.json
 CLAUDE.md
 
-# Do not track any .claude/ in module subdirectories
+# Do not track any AI setup in module subdirectories
 **/.claude/
+**/.commandcode/
 
 # IDE
 .idea/
@@ -30,4 +33,3 @@ phpstorm_plugins
 .cspellcache
 *.sql.*
 junit.xml
-.dmux/
